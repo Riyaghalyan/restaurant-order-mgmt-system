@@ -1,4 +1,4 @@
-# restaurant-order-mgmt-system
+# restaurant-order-mgmt-system [low level design]
 Overview
 
 This is a console-based Restaurant Order Management System built in Java.
